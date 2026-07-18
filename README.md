@@ -282,11 +282,6 @@ Follow the established coding standards and project architecture.
 
 ---
 
-# 📄 License
-
-This project is licensed under the MIT License.
-
----
 
 <div align="center">
 
